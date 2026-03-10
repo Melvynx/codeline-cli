@@ -40,7 +40,7 @@ usersResource
       if (opts.id.includes("@")) {
         params.email = opts.id;
       } else {
-        params.id = opts.id;
+        params.userId = opts.id;
       }
       const data = await client.post("/get_user", params);
       output(data, { json: opts.json, format: opts.format });

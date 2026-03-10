@@ -36,7 +36,7 @@ ordersResource
   .addHelpText("after", "\nExamples:\n  codeline-cli orders get --id abc123\n  codeline-cli orders get --id abc123 --json")
   .action(async (opts: { id: string; json?: boolean; format?: string }) => {
     try {
-      const data = await client.post("/get_order", { id: opts.id });
+      const data = await client.post("/get_order", { orderId: opts.id });
       output(data, { json: opts.json, format: opts.format });
     } catch (err) {
       handleError(err, opts.json);

@@ -33,7 +33,7 @@ productsResource
   .addHelpText("after", "\nExamples:\n  codeline-cli products get --id abc123\n  codeline-cli products get --id abc123 --json")
   .action(async (opts: { id: string; json?: boolean; format?: string }) => {
     try {
-      const data = await client.post("/get_product", { id: opts.id });
+      const data = await client.post("/get_product", { productId: opts.id });
       output(data, { json: opts.json, format: opts.format });
     } catch (err) {
       handleError(err, opts.json);
