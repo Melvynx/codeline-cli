@@ -7,7 +7,7 @@
     "codeline-cli": "./dist/index.js"
   },
   "scripts": {
-    "build": "bun build src/index.ts --outfile dist/index.js --target bun",
+    "build": "bun build src/index.ts --outfile dist/codeline-cli.js --target bun",
     "dev": "bun run src/index.ts"
   },
   "dependencies": {
