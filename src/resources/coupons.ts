@@ -50,7 +50,7 @@ couponsResource
     try {
       const body: Record<string, unknown> = {
         code: opts.code,
-        discount: Number(opts.discount),
+        discountAmount: Number(opts.discount),
       };
       if (opts.type) body.type = opts.type;
       if (opts.maxUses) body.max_uses = Number(opts.maxUses);
